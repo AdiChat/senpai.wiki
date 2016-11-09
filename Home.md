@@ -1,4 +1,17 @@
 # ReadLess
 
-A python module and a web application for conversation and text summarization. Much more exciting things are yet to come.
-Now, you can get an idea of the content of huge documents in less time. 
+A python module and a web application for conversation and text summarization and much more exciting features.
+
+_Features_ provided by this module:
+* **Keyword extraction**
+* **Text Segmentation** using:
+   * **TextTiling** with **Block Score**
+   * **TextTiling** with **Vocabulary introduction**
+   * **Random**
+* **Conversational summarization** using **Cluster Rank**
+* **Text summarization** using : 
+   * **TextRank**
+   * **LexRank**
+   * **Edmundson**
+   * **Latent Semantic Analysis**
+   * **Random**
