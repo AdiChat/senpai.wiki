@@ -1,1 +1,1 @@
-                         [@AdiChat](https://github.com/AdiChat) 📧: aditianhacker [at] gmail [dot] com ✋ 
+                             📧: aditianhacker [at] gmail [dot] com ✋ 
