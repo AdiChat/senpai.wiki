@@ -15,3 +15,6 @@ _Features_ provided by this module:
    * **Edmundson**
    * **Latent Semantic Analysis**
    * **Random**
+
+### 👮 [LICENSE](https://github.com/AdiChat/Read-Less/blob/master/LICENSE)
+
