@@ -1,4 +1,4 @@
-# ReadLess
+# ReadLess 📖
 
 A python module and a web application for conversation and text summarization and much more exciting features.
 
