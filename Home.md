@@ -4,6 +4,10 @@ A python module and a web application for conversation and text summarization an
 
 _Features_ provided by this module:
 * **Keyword extraction**
+* **Part of Speech Tagger** using:
+   * Regular expressions
+* **Parser** for:
+   * Tweets
 * **Text Segmentation** using:
    * **TextTiling** with **Block Score**
    * **TextTiling** with **Vocabulary introduction**
