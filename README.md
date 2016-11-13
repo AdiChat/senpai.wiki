@@ -1,8 +1,10 @@
 # ReadLess 📖
 
-A python module for conversation and text summarization and much more exciting features.
+A python module for conversation📞 and text 📚 summarization and much more exciting features.
 
-_Features_ provided by this module:
+Find this module on **PyPI**:dash: [**here**](https://pypi.python.org/pypi/readless)
+
+###💪_Features_ provided by this module:
 
 * **Text Segmentation** using:
    * **TextTiling** with **Block Score**
@@ -13,9 +15,9 @@ _Features_ provided by this module:
    * **TextRank**
    * **Random**
 
-## Installation
+## Installation 🏭
 
-Make sure you have [Python](http://www.python.org/) 2.7/3.3+ and [pip](https://crate.io/packages/pip/)([Windows](http://docs.python-guide.org/en/latest/starting/install/win/), [Linux](http://docs.python-guide.org/en/latest/starting/install/linux/)) installed. Run simply (preferred way):
+Make sure you have [Python](http://www.python.org/) 2.7+ and [pip](https://crate.io/packages/pip/)([Windows](http://docs.python-guide.org/en/latest/starting/install/win/), [Linux](http://docs.python-guide.org/en/latest/starting/install/linux/)) installed. Simply, run:
 
 ```sh
 $ [sudo] pip install readless
@@ -27,7 +29,7 @@ Or for the latest version in development:
 $ [sudo] pip install git+git://github.com/adichat/read-less.git
 ```
 
-## ReadLess API
+## ReadLess API 📚 🗽 
 
 You can use readless like a library in your project.
 
@@ -52,9 +54,9 @@ pathToFile = "C:/conversation.in"
 segmentedText = segmentation.segmentFile(pathToFile)
 ```
 
-For a detailed list of other API functionalities, see [**ReadLess Documentation**]().
+For a detailed list of other API functionalities, see [**ReadLess Documentation**](https://github.com/AdiChat/Read-Less/blob/master/Documentation.md).
 
-## Contributions
+## Contributions 📂 
 
 All contributions are welcomed. This module is in development and there are several scopes of improvement. Tests are to be implemented along with other Summarization algorithms with support for web page summarization. For upcoming features, see [Future developments]().
 
