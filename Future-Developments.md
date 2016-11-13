@@ -5,10 +5,10 @@ _Features_ to be provided by this module:
 * **Parser** for:
    * Text ✔️ 
    * Web page
-* **Text Segmentation** using: ✔️ 
+* **Text Segmentation** using: ✅  
    * **TextTiling** with **Block Score** ✔️ 
    * **TextTiling** with **Vocabulary introduction** ✔️ 
-* **Conversational summarization** using:
+* **Conversational summarization** using: ✅ 
    * **Cluster Rank** ✔️ 
 * **Text summarization** using : 
    * **TextRank** ✔️ 
