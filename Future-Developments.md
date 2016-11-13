@@ -4,11 +4,10 @@ _Features_ to be provided by this module:
    * Regular expressions
 * **Parser** for:
    * Text ✔️ 
-   * Tweets
-* **Text Segmentation** using:
+   * Web page
+* **Text Segmentation** using: ✔️ 
    * **TextTiling** with **Block Score** ✔️ 
    * **TextTiling** with **Vocabulary introduction** ✔️ 
-   * **Random**
 * **Conversational summarization** using:
    * **Cluster Rank** ✔️ 
 * **Text summarization** using : 
