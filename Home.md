@@ -4,7 +4,7 @@ A python module for conversation📞 and text 📚 summarization and much more e
 
 Find this module on **PyPI**:dash: [**here**](https://pypi.python.org/pypi/readless)
 
-###💪_Features_ provided by this module:
+### 💪_Features_ provided by this module:
 
 * **Text Segmentation** using:
    * **TextTiling** with **Block Score**
