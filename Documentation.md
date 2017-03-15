@@ -1,11 +1,11 @@
-#Documentation
+ # Documentation
 
-##Major Features:
+## Major Features:
 * Conversation Summarization
 * Text Summarization
 * Text Segmentation
 
-##Feature: Conversation Summarization
+## Feature: Conversation Summarization
 
 Concerned File: [**ClusterRank.py**](https://github.com/AdiChat/Read-Less/blob/master/readless/Summarization/clusterrank.py)
 
@@ -19,7 +19,7 @@ Functionalities of **ClusterRank summarization**:
 * `summarize(data)`:
 * `summarizeFile(pathToFile)`:
 
-##Feature: Text Summarization
+## Feature: Text Summarization
 
 Concerned Files: [**TextRank.py**](https://github.com/AdiChat/Read-Less/blob/master/readless/Summarization/textrank.py), [**RandomSum.py**](https://github.com/AdiChat/Read-Less/blob/master/readless/Summarization/randomSum.py)
 
@@ -39,7 +39,7 @@ Functionalities of **Random Summarization**:
 * `summarize(data)`:
 * `summarizeFile(pathToFile)`:
 
-##Feature: Text Segmentation
+## Feature: Text Segmentation
 
 Concerned File: [**TextTiling.py**](https://github.com/AdiChat/Read-Less/blob/master/readless/Segmentation/texttiling.py)
 
